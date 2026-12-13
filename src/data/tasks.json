@@ -1,0 +1,35 @@
+[
+  {
+    "id": "2453b3b4-0c41-4703-8659-61a99f573293",
+    "title": "Veri modeli tasarımı",
+    "description": "Görev veri yapısının hazırlanması",
+    "project": "TaskFlow",
+    "assignee": "Gizem Güven",
+    "priority": "high",
+    "status": "completed",
+    "createdAt": "2026-12-13T21:14:48.589Z",
+    "updatedAt": "2026-12-13T21:14:48.589Z"
+  },
+  {
+    "id": "54b1c271-1ab8-40b0-84fb-21f3326b3de0",
+    "title": "API testlerinin yapılması",
+    "description": "Postman ile CRUD işlemlerinin test edilmesi",
+    "project": "TaskFlow",
+    "assignee": "Ayşe Yılmaz",
+    "priority": "medium",
+    "status": "in-progress",
+    "createdAt": "2026-12-13T21:15:46.406Z",
+    "updatedAt": "2026-12-13T21:15:46.406Z"
+  },
+  {
+    "id": "d270121b-7164-4c4a-90d0-5548c66bd6e4",
+    "title": "Ürün listeleme ekranı",
+    "description": "Ürün katalog ekranının hazırlanması",
+    "project": "NovaStore",
+    "assignee": "Ahmet Demir",
+    "priority": "low",
+    "status": "pending",
+    "createdAt": "2026-12-13T21:16:07.322Z",
+    "updatedAt": "2026-12-13T21:16:07.322Z"
+  }
+]
